@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="lcBg" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1025"/>
+      <stop offset="100%" stop-color="#070817"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#lcBg)"/>
+  <circle cx="170" cy="110" r="140" fill="#8657F5" fill-opacity="0.16"/>
+  <circle cx="480" cy="280" r="130" fill="#B05CFF" fill-opacity="0.14"/>
+  <!-- Terminal window -->
+  <rect x="54" y="42" width="532" height="296" rx="16" fill="#090B1A" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+  <rect x="54" y="42" width="532" height="36" rx="16" fill="rgba(255,255,255,0.04)"/>
+  <circle cx="80" cy="60" r="5" fill="#FF5F56"/>
+  <circle cx="98" cy="60" r="5" fill="#FFBD2E"/>
+  <circle cx="116" cy="60" r="5" fill="#27C93F"/>
+  <text x="320" y="65" text-anchor="middle" fill="#A5A5B8" font-family="monospace" font-size="12">library_system.c — gcc</text>
+  <text x="84" y="114" fill="#B05CFF" font-family="monospace" font-size="14">$ ./library_management</text>
+  <text x="84" y="146" fill="#FFFFFF" font-family="monospace" font-size="13">=== LIBRARY MANAGEMENT SYSTEM (C) ===</text>
+  <text x="84" y="176" fill="#A5A5B8" font-family="monospace" font-size="13">[1] Add Book Record  -&gt; fopen("books.dat", "ab")</text>
+  <text x="84" y="204" fill="#A5A5B8" font-family="monospace" font-size="13">[2] Borrow Book      -&gt; fread() / fwrite()</text>
+  <text x="84" y="232" fill="#A5A5B8" font-family="monospace" font-size="13">[3] Return Book      -&gt; update_record()</text>
+  <text x="84" y="260" fill="#A5A5B8" font-family="monospace" font-size="13">[4] Display Catalog  -&gt; struct Book[]</text>
+  <rect x="84" y="284" width="220" height="26" rx="6" fill="rgba(134,87,245,0.2)" stroke="#8657F5"/>
+  <text x="98" y="301" fill="#FFFFFF" font-family="monospace" font-size="12">Status: File I/O Ready _</text>
+</svg>

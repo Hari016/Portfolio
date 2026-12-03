@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1025"/>
+      <stop offset="100%" stop-color="#070817"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="40" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8657F5"/>
+      <stop offset="100%" stop-color="#B05CFF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#8657F5" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#070817" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" rx="28" fill="url(#bgGrad)"/>
+  <circle cx="200" cy="180" r="160" fill="url(#glow)"/>
+  <g opacity="0.14" stroke="#FFFFFF" stroke-width="1">
+    <path d="M0 80H400M0 160H400M0 240H400M0 320H400M80 0V400M160 0V400M240 0V400M320 0V400"/>
+  </g>
+  <circle cx="200" cy="154" r="56" fill="#131736" stroke="url(#accentGrad)" stroke-width="3"/>
+  <path d="M108 326C108 269.667 149.19 224 200 224C250.81 224 292 269.667 292 326" fill="#131736" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round"/>
+  <text x="200" y="168" text-anchor="middle" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="38" font-weight="700" letter-spacing="2">HT</text>
+  <rect x="112" y="336" width="176" height="32" rx="16" fill="#0D1025" stroke="rgba(255,255,255,0.16)"/>
+  <text x="200" y="357" text-anchor="middle" fill="#A5A5B8" font-family="Inter, sans-serif" font-size="12" font-weight="600">&lt;Hari Singh Thagunna /&gt;</text>
+</svg>

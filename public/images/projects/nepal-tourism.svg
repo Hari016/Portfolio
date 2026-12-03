@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="ntBg" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1025"/>
+      <stop offset="100%" stop-color="#070817"/>
+    </linearGradient>
+    <linearGradient id="ntAccent" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8657F5"/>
+      <stop offset="100%" stop-color="#B05CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#ntBg)"/>
+  <circle cx="510" cy="80" r="130" fill="#8657F5" fill-opacity="0.18"/>
+  <circle cx="140" cy="300" r="140" fill="#3B82F6" fill-opacity="0.14"/>
+  <!-- Browser frame -->
+  <rect x="44" y="34" width="552" height="312" rx="18" fill="#10142D" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <circle cx="70" cy="56" r="5" fill="#FF5F56"/>
+  <circle cx="88" cy="56" r="5" fill="#FFBD2E"/>
+  <circle cx="106" cy="56" r="5" fill="#27C93F"/>
+  <rect x="140" y="47" width="280" height="18" rx="9" fill="rgba(255,255,255,0.06)"/>
+  <!-- Mountain silhouette -->
+  <path d="M68 250L168 130L234 198L318 106L424 218L490 156L572 250H68Z" fill="url(#ntAccent)" fill-opacity="0.22"/>
+  <path d="M68 250L168 130L234 198L318 106L424 218L490 156L572 250" stroke="url(#ntAccent)" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Location pins -->
+  <g transform="translate(304,88)">
+    <path d="M14 0C6.27 0 0 6.27 0 14C0 24.5 14 36 14 36C14 36 28 24.5 28 14C28 6.27 21.73 0 14 0Z" fill="#B05CFF"/>
+    <circle cx="14" cy="14" r="5" fill="#070817"/>
+  </g>
+  <g transform="translate(156,116)">
+    <path d="M10 0C4.48 0 0 4.48 0 10C0 17.5 10 26 10 26C10 26 20 17.5 20 10C20 4.48 15.52 0 10 0Z" fill="#8657F5"/>
+    <circle cx="10" cy="10" r="3.5" fill="#FFFFFF"/>
+  </g>
+  <!-- Bottom cards -->
+  <rect x="72" y="268" width="150" height="56" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="86" y="282" width="84" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="86" y="298" width="114" height="6" rx="3" fill="#A5A5B8" fill-opacity="0.6"/>
+  <rect x="244" y="268" width="150" height="56" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="258" y="282" width="92" height="8" rx="4" fill="#B05CFF" fill-opacity="0.9"/>
+  <rect x="258" y="298" width="110" height="6" rx="3" fill="#A5A5B8" fill-opacity="0.6"/>
+  <rect x="416" y="268" width="150" height="56" rx="10" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="430" y="282" width="76" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.8"/>
+  <rect x="430" y="298" width="106" height="6" rx="3" fill="#A5A5B8" fill-opacity="0.6"/>
+</svg>

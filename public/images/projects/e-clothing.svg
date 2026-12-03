@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="ecBg" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1025"/>
+      <stop offset="100%" stop-color="#070817"/>
+    </linearGradient>
+    <linearGradient id="ecAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8657F5"/>
+      <stop offset="100%" stop-color="#B05CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#ecBg)"/>
+  <circle cx="150" cy="90" r="140" fill="#B05CFF" fill-opacity="0.16"/>
+  <circle cx="510" cy="290" r="140" fill="#8657F5" fill-opacity="0.16"/>
+  <rect x="44" y="34" width="552" height="312" rx="18" fill="#10142D" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <!-- Storefront Header -->
+  <rect x="70" y="56" width="110" height="12" rx="6" fill="url(#ecAccent)"/>
+  <rect x="400" y="56" width="50" height="10" rx="5" fill="rgba(255,255,255,0.2)"/>
+  <rect x="466" y="56" width="50" height="10" rx="5" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="550" cy="61" r="12" fill="rgba(134,87,245,0.25)" stroke="#8657F5"/>
+  <!-- Product Cards -->
+  <rect x="70" y="96" width="154" height="222" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="86" y="112" width="122" height="126" rx="10" fill="rgba(134,87,245,0.15)"/>
+  <path d="M126 144L147 134L168 144L178 164L164 170V210H130V170L116 164L126 144Z" stroke="#B05CFF" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="86" y="254" width="96" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="86" y="274" width="54" height="8" rx="4" fill="#8657F5"/>
+  <rect x="156" y="290" width="52" height="18" rx="9" fill="url(#ecAccent)"/>
+
+  <rect x="243" y="96" width="154" height="222" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(176,92,255,0.45)"/>
+  <rect x="259" y="112" width="122" height="126" rx="10" fill="rgba(176,92,255,0.18)"/>
+  <path d="M294 148C294 139 306 134 320 134C334 134 346 139 346 148L352 208H288L294 148Z" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="259" y="254" width="104" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="259" y="274" width="60" height="8" rx="4" fill="#B05CFF"/>
+  <rect x="329" y="290" width="52" height="18" rx="9" fill="url(#ecAccent)"/>
+
+  <rect x="416" y="96" width="154" height="222" rx="14" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="432" y="112" width="122" height="126" rx="10" fill="rgba(59,130,246,0.15)"/>
+  <rect x="466" y="142" width="54" height="66" rx="8" stroke="#60A5FA" stroke-width="2.5"/>
+  <rect x="432" y="254" width="90" height="9" rx="4.5" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="432" y="274" width="52" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="502" y="290" width="52" height="18" rx="9" fill="url(#ecAccent)"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" fill="none">
+  <defs>
+    <linearGradient id="lvBg" x1="0" y1="0" x2="640" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1025"/>
+      <stop offset="100%" stop-color="#070817"/>
+    </linearGradient>
+    <linearGradient id="lvAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8657F5"/>
+      <stop offset="100%" stop-color="#B05CFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" fill="url(#lvBg)"/>
+  <circle cx="490" cy="270" r="140" fill="#8657F5" fill-opacity="0.16"/>
+  <rect x="44" y="34" width="552" height="312" rx="18" fill="#10142D" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+  <!-- Desktop App Sidebar + Table -->
+  <rect x="64" y="54" width="136" height="272" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="82" y="76" width="100" height="12" rx="6" fill="url(#lvAccent)"/>
+  <rect x="82" y="114" width="96" height="24" rx="6" fill="rgba(134,87,245,0.22)"/>
+  <rect x="82" y="150" width="96" height="24" rx="6" fill="rgba(255,255,255,0.05)"/>
+  <rect x="82" y="186" width="96" height="24" rx="6" fill="rgba(255,255,255,0.05)"/>
+  <rect x="82" y="222" width="96" height="24" rx="6" fill="rgba(255,255,255,0.05)"/>
+  <!-- Books + SQL Cylinder -->
+  <rect x="222" y="54" width="354" height="90" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="242" y="74" width="110" height="50" rx="8" fill="rgba(134,87,245,0.16)" stroke="#8657F5"/>
+  <rect x="372" y="74" width="110" height="50" rx="8" fill="rgba(176,92,255,0.16)" stroke="#B05CFF"/>
+  <ellipse cx="532" cy="84" rx="24" ry="8" fill="#60A5FA" fill-opacity="0.35" stroke="#60A5FA"/>
+  <path d="M508 84V114C508 118.4 518.7 122 532 122C545.3 122 556 118.4 556 114V84" stroke="#60A5FA"/>
+  <!-- Data Grid -->
+  <rect x="222" y="162" width="354" height="164" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="242" y="182" width="314" height="20" rx="6" fill="rgba(134,87,245,0.2)"/>
+  <rect x="242" y="216" width="314" height="16" rx="4" fill="rgba(255,255,255,0.06)"/>
+  <rect x="242" y="246" width="314" height="16" rx="4" fill="rgba(255,255,255,0.04)"/>
+  <rect x="242" y="276" width="314" height="16" rx="4" fill="rgba(255,255,255,0.06)"/>
+</svg>
